@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API Gateway - Gestion des Inscriptions</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f6f8fb;
+      color: #18212f;
+    }
+
+    main {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 32px;
+    }
+
+    p {
+      margin: 0 0 28px;
+      color: #4e5b6c;
+      line-height: 1.5;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    a {
+      display: block;
+      padding: 18px;
+      border: 1px solid #d8e0ea;
+      border-radius: 8px;
+      background: #fff;
+      color: #0b5cad;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    a span {
+      display: block;
+      margin-top: 8px;
+      color: #5d6878;
+      font-size: 14px;
+      font-weight: 400;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>API Gateway - Gestion des Inscriptions</h1>
+    <p>La passerelle API fonctionne sur le port 8080. Utilisez ces liens pour inspecter les services via le gateway.</p>
+
+    <div class="grid">
+      <a href="/api/students">Etudiants<span>GET /api/students</span></a>
+      <a href="/api/courses">Cours<span>GET /api/courses</span></a>
+      <a href="/api/enrollments">Toutes les inscriptions<span>GET /api/enrollments</span></a>
+    </div>
+  </main>
+</body>
+</html>
